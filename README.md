@@ -3,7 +3,7 @@
 # Tarea Semana 3
 ## Comparacion entre Programacion Tradicional y Programacion Orientada a Objetos en Python
 
-**Estudiante:** Escribe aqui tu nombre completo.
+**Estudiante:** Alex Eduardo Tanguila Grefa
 
 ## 1. Descripcion del proyecto
 
@@ -19,11 +19,10 @@ El segundo programa utiliza una clase llamada Mascota, que contiene los atributo
 
 Se crean dos objetos para representar a las mascotas y mostrar sus respectivas caracteristicas y sonidos.
 
-## 4. Diferencias encontradas
+## 4. Estructura del proyecto
 
-La programacion tradicional organiza el codigo mediante variables y funciones, mientras que la programacion orientada a objetos permite organizar la informacion mediante clases y objetos.
+<img width="567" height="212" alt="image" src="https://github.com/user-attachments/assets/dad0f881-5830-4b09-9f97-564494adc621" />
 
-La programacion orientada a objetos facilita la reutilizacion del codigo, porque los atributos y metodos se agrupan dentro de una misma clase.
 
 ## 5. Reflexion final
 
